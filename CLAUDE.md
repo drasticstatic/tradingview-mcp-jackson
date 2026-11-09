@@ -157,6 +157,16 @@ Claude Code ←→ MCP Server (stdio) ←→ CDP (localhost:9222) ←→ Trading
 
 Pine graphics path: `study._graphics._primitivesCollection.dwglines.get('lines').get(false)._primitivesDataById`
 
+## Working here
+
+- **Attestation.** In repositories Christopher owns, Claude may do the line-by-line review of files the public-lane
+  scanner (`scripts/scan-public-lane.sh`) flags and record it in `PUBLIC-ALLOWLIST-ATTESTED.txt`. The officer field
+  names the actual reviewer (e.g. `Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]`), never Christopher's name for a
+  review he did not do. When a flagged file names or describes another person or organisation, lean toward
+  transparency (a short note they could read), not a silent drop or a gate that stalls publishing. In an
+  organisation's repositories, attesting stays with a human who holds the role unless its officers delegate it in
+  writing (their `CLAUDE.md`); helpers prepare the attestation lines and hand them over.
+
 
 ---
 
